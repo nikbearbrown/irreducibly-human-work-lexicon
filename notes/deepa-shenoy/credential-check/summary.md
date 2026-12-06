@@ -1,6 +1,6 @@
 # Credential check: results
 
-88 data and IT credentials, each looked up on the issuer's own site. Links opened and confirmed by hand: 0 of 88.
+88 data and IT credentials, each looked up on the issuer's own site. Links opened and confirmed by hand: 85 of 88.
 
 | Status | Count |
 |---|---|
