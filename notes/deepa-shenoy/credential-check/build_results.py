@@ -55,7 +55,7 @@ NAME_DIFFERS = {  # the issuer's page uses a different name from the entry (not 
     "Certified Associate in Python Programming", "Certified Network Defense Architect",
     "Certified Software Test Engineer", "International Computer Driving Licence", "ITIL Foundation",
     "ITIL Practitioner", "Microsoft Dynamics 365 Field Service certification",
-    "SACA Certified Industry 4.0 IIoT Net Data"}
+    "SACA Certified Industry 4.0 IIoT Net Data", "CompTIA Instructor+"}
 REPLACED_BY = {  # entry -> what the issuer says replaced it
     "CompTIA Advanced Security Practitioner (CASP+)": "CompTIA SecurityX", "CompTIA IT Fundamentals+": "CompTIA Tech+",
     "CCNA Security": "Cisco Certified Network Associate (CCNA)",

@@ -1,15 +1,15 @@
 # Credential check: results
 
-88 data and IT credentials, each looked up on the issuer's own site. Links opened and confirmed by hand: 84 of 88.
+88 data and IT credentials, each looked up on the issuer's own site. Links opened and confirmed by hand: 81 of 88.
 
 | Status | Count |
 |---|---|
 | active | 57 |
-| retired | 19 |
-| unknown | 10 |
+| retired | 21 |
+| unknown | 8 |
 | being-replaced | 2 |
 
-Name on the issuer's page differs from the entry's name: 18.
+Name on the issuer's page differs from the entry's name: 19.
 
 | Entry | Issuer | Name the issuer uses | Status | Note | Link |
 |---|---|---|---|---|---|
@@ -48,8 +48,8 @@ Name on the issuer's page differs from the entry's name: 18.
 | CompTIA Network Security Professional (CNSP) | CompTIA | CompTIA Network Security Professional | active | Stackable certification earned by holding the component certifications; no separate exam | https://www.comptia.org/en-us/resources/stackables/ |
 | CompTIA Security Analytics Expert (CSAE) | CompTIA | CompTIA Security Analytics Expert | active | Stackable certification earned by holding the component certifications; no separate exam | https://www.comptia.org/en-us/resources/stackables/ |
 | CompTIA Security Infrastructure Expert (CSIE) | CompTIA | CompTIA Secure Infrastructure Expert | active | Stackable certification earned by holding the component certifications; no separate exam; issuer's name is 'Secure Infrastructure Expert', entry says 'Security Infrastructure Expert' | https://www.comptia.org/en-us/resources/stackables/ |
-| CompTIA HTI+ | CompTIA | - | unknown | Not on CompTIA's retired list or current site; HTI+ (Home Technology Integrator, 2003) appears to have been succeeded by CEA-CompTIA DHTI+ (2007), retired 2009. No issuer page found | - |
-| CompTIA Instructor+ | CompTIA | - | unknown | No CompTIA credential by this name on the issuer's site; possibly CompTIA CTT+ (Certified Technical Trainer), retired 2023. Not confirmed | - |
+| CompTIA HTI+ | CompTIA | CompTIA Home Technology Integrator (HTI+) | retired | 2003 credential, followed by DHTI+, which CompTIA lists as retired (2009). CompTIA has no page for HTI+ itself. | https://help.comptia.org/hc/en-us/articles/10830728209300-Which-CompTIA-Certifications-Have-Been-Retired |
+| CompTIA Instructor+ | CompTIA | CompTIA Certified Technical Trainer (CTT+) | retired | CompTIA has no 'Instructor+'; its trainer credential is CTT+, retired in 2023. Entry name assumed to mean CTT+. | https://www.comptia.org/blog/comptia-ctt-a-certification-for-a-special-kind-of-trainer |
 | GIAC Certified Enterprise Defender | GIAC (Global Information Assurance Certification) | GIAC Certified Enterprise Defender (GCED) | active |  | https://www.giac.org/certifications/certified-enterprise-defender-gced/ |
 | GIAC Cyber Threat Intelligence | GIAC (Global Information Assurance Certification) | GIAC Cyber Threat Intelligence (GCTI) | active |  | https://www.giac.org/certifications/cyber-threat-intelligence-gcti/ |
 | GIAC Exploit Researcher and Advanced Penetration Tester | GIAC (Global Information Assurance Certification) | GIAC Exploit Researcher and Advanced Penetration Tester (GXPN) | active |  | https://www.giac.org/certifications/exploit-researcher-advanced-penetration-tester-gxpn/ |
@@ -81,7 +81,7 @@ Name on the issuer's page differs from the entry's name: 18.
 | Certified TestStand Developer | NI (National Instruments) | Certified TestStand Developer (CTD) | active | First of two TestStand levels (CTD, then CTA). | https://www.ni.com/en/shop/services/education-services/certification-program.html |
 | Certified Network Defense Architect | EC-Council | Certified Network Defence Architect (CNDA) | active | Issuer spells it 'Defence'. No exam: awarded to CEH holders who work for government or military. | https://cert.eccouncil.org/cnda.html |
 | Certified Software Test Engineer | Quality Assurance Institute (QAI) / Software Certifications | Certified Software Tester (CSTE) | active | Renamed: issuer now calls it 'Certified Software Tester'. Entry uses the old name. | https://www.softwarecertifications.org |
-| Crestron Certified Programmer | Crestron Technical Institute (Crestron Electronics) | Crestron Certified Programmer (CCP) | active | Holders must attend a Crestron Masters event every 3 years. Issuer's own programme page not found; ref is Crestron training page. | https://www.crestron.com/Training-Events/Training |
+| Crestron Certified Programmer | Crestron Technical Institute (Crestron Electronics) | Crestron Certified Programmer (CCP) | active | Crestron Masters page names Crestron Certified Programmers (CCP); attending Masters keeps the certification. | https://www.crestron.com/masters |
 | International Computer Driving Licence | ICDL Foundation | International Certification of Digital Literacy (ICDL) | active | Renamed: 'Computer Driving Licence' is the old name (formerly ECDL in Europe). | https://icdl.org/about-us/ |
 | ITIL Expert | PeopleCert (owner of ITIL) | ITIL Expert (ITIL v3) | retired | ITIL v3 top level; no longer offered. v3 Expert holders move to ITIL (Version 5) via the Managing Professional Transition module. | https://www.peoplecert.org/browse-certifications/it-governance-and-service-management |
 | ITIL Foundation | PeopleCert (owner of ITIL) | ITIL Foundation (Version 5) | being-replaced | ITIL (Version 5) launched 2026-02-12. ITIL 4 Foundation still offered in parallel; no retirement date announced. | https://peoplecert.org/news-and-announcements/itil-version-5-explained |
@@ -94,10 +94,10 @@ Name on the issuer's page differs from the entry's name: 18.
 | Oracle Certified Associate | Oracle University | Oracle Certified Associate (OCA) – certification level | unknown | A level name (Associate/Professional/Master), not one credential. Older OCA titles are tied to versions; many retired. | https://www.oracle.com/uk/corporate/features/oracle-certification.html |
 | Oracle Certified Java Programmer | Oracle University (Japan) | Oracle Certified Java Programmer (Bronze / Silver / Gold) | active | This exact name is Oracle Japan's Java track; SE 25 Silver/Gold listed, older SE versions being withdrawn. | https://www.oracle.com/jp/education/certification/certifications-list/ |
 | Oracle Certified Master | Oracle University | Oracle Certified Master (OCM) | unknown | Level name; 11g OCM exam retired 2019-12-31. Current OCM availability not confirmed on an Oracle page. | https://blogs.oracle.com/oracleuniversity/post/oracle-certification-highlights-june |
-| Oracle Database 11g Administrator Certified Associate | Oracle University | Oracle Database 11g Administrator Certified Associate | retired | 11g is a retired database version; exam 1Z0-052 ended 2019-12-31 (Oracle community post; confirm on an Oracle page). | https://community.oracle.com/mosc/discussion/4287577/hhttps:/us.v-cdn.net |
+| Oracle Database 11g Administrator Certified Associate | Oracle University | Oracle Database 11g Administrator Certified Associate | retired | Oracle lists 11g credentials among retired ones and gives upgrade paths to keep them active; exam 1Z0-052 ended 2019-12-31. | https://learn.oracle.com/education/html/pages/OracleDatabaseRecertificationUpgradePaths.pdf |
 | Red Hat certification | Red Hat | Red Hat Certification (program) | unknown | Umbrella name, not one credential. | https://www.redhat.com/certification/rhca |
 | Red Hat Certified Engineer | Red Hat | Red Hat Certified Engineer (RHCE) | active | Red Hat also now lists 'RHCE in Enterprise Linux'; check which name the main page uses. | https://redhat.com/certification/rhce |
 | SACA Certified Industry 4.0 IIoT Net Data | Smart Automation Certification Alliance (SACA) | C-104 Certified Industry 4.0 Associate – IIoT, Networking & Data Analytics | active | Ref is SACA's associate-certifications page; open it to confirm. | https://www.saca.org/smart-automation-certifications/associate-certifications/ |
-| Security Certified Network Architect | Security Certified Program (SCP) | Security Certified Network Architect (SCNA) | unknown | No issuer website found. Only a forum post says the programme is defunct; needs a primary source. | https://community.infosecinstitute.com/discussion/82790/security-certified-program-scns-scnp-scna-certifications-now-defunct |
+| Security Certified Network Architect | Security Certified Program (SCP) | Security Certified Network Architect (SCNA) | unknown | No issuer page exists; the Security Certified Program's site is gone. Only third-party reports say it is defunct. | - |
 | Web programming certificate | - | - | unknown | Generic programme name; many colleges issue it. No single issuer. | - |
 | Web technologies certificate | - | - | unknown | Generic programme name; many colleges issue it. No single issuer. | - |
