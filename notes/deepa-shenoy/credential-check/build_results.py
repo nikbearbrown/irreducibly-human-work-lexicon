@@ -2,7 +2,9 @@
 
     python3 -I notes/deepa-shenoy/credential-check/build_results.py
 
-Reads   results.tsv  (one row per credential; `confirmed_by_deepa` is yes / no / blank, `retrieved` is the date opened)
+Reads   results.tsv    one row per credential (what was found, and the issuer link)
+        confirmed.txt  written and committed by Deepa herself: a `date:` line, then the entry names whose
+                       issuer link she opened and confirmed, one per line. Rows not listed stay unconfirmed.
 Writes  results.jsonl  one object per row: {"id", "evidence": [...], "credential": {...}}
         summary.md     counts and the table of findings
 
@@ -73,10 +75,29 @@ def load_schemas():
     return jsonschema.Draft202012Validator(ev), jsonschema.Draft202012Validator(cred)
 
 
+def confirmations():
+    f = HERE / "confirmed.txt"
+    if not f.exists():
+        return None, set()
+    date, names = None, set()
+    for line in f.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        if line.lower().startswith("date:"):
+            date = line.split(":", 1)[1].strip()
+        else:
+            names.add(line)
+    return date, names
+
+
+CONF_DATE, CONFIRMED = confirmations()
+
+
 def record(r):
     name, issuer, ref = r["preferred_name"], r["issuer"], r["ref"]
-    opened = r.get("confirmed_by_deepa", "").strip().lower() == "yes"
-    when = r.get("retrieved", "").strip() or TODAY
+    opened = name in CONFIRMED and bool(CONF_DATE)
+    when = CONF_DATE if opened else TODAY
     ver = "page-read" if opened else "search-results-only"
     out = {"id": r["id"], "preferred_name": name, "evidence": []}
     if name in UMBRELLA or name in GENERIC or name in NO_ISSUER_PAGE or not issuer or not ref:
@@ -129,7 +150,11 @@ def main():
 
     st = Counter(r["status"] for r in rows)
     renamed = [r for r in rows if r["preferred_name"] in NAME_DIFFERS]
-    opened = sum(r.get("confirmed_by_deepa", "").strip().lower() == "yes" for r in rows)
+    opened = sum(r["preferred_name"] in CONFIRMED and bool(CONF_DATE) for r in rows)
+    unknown = CONFIRMED - {r["preferred_name"] for r in rows}
+    for n in sorted(unknown):
+        bad += 1
+        print("confirmed.txt names an entry not in results.tsv:", n)
     lines = ["# Credential check: results", "",
              f"{len(rows)} data and IT credentials, each looked up on the issuer's own site. Links opened and confirmed by hand: {opened} of {len(rows)}.", "",
              "| Status | Count |", "|---|---|"]
