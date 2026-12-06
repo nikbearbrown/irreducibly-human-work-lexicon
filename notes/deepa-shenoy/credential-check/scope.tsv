@@ -1,0 +1,89 @@
+id	preferred_name	specificity_guess	file
+tp5pvtb8jm	CCNA Security	specific	entries/ccna-security.json
+aksp1d11ue	CCNP Security	specific	entries/ccnp-security.json
+ybw6kkeozr	Certified Analytics Professional	specific	entries/certified-analytics-professional.json
+tpeupqg8nc	Certified Associate in Python Programming	specific	entries/certified-associate-in-python-programming.json
+s1txpyxeni	Certified Forensic Computer Examiner	specific	entries/certified-forensic-computer-examiner.json
+s2zzeayjq5	Certified Health Data Analyst	specific	entries/certified-health-data-analyst.json
+jkb7vkaplr	Certified LabVIEW Developer	specific	entries/certified-labview-developer.json
+pjtm4az4zk	Certified Network Defense Architect	specific	entries/certified-network-defense-architect.json
+o1xpuawvk0	Certified Software Test Engineer	specific	entries/certified-software-test-engineer.json
+g9om1bz8je	Certified TestStand Developer	specific	entries/certified-teststand-developer.json
+vluo660bsd	Cisco Certified Support Technician	specific	entries/cisco-certified-support-technician.json
+wgw1egxf8r	CompTIA A+	specific	entries/comptia-a.json
+bsoj3bsv0c	CompTIA Advanced Security Practitioner (CASP+)	specific	entries/comptia-advanced-security-practitioner-casp.json
+lig1s0s4xw	CompTIA CDIA+	specific	entries/comptia-cdia.json
+c7ryr6hcu4	CompTIA Cloud Admin Professional (CCAP)	specific	entries/comptia-cloud-admin-professional-ccap.json
+ogjik02dz9	CompTIA Cloud Essentials+	specific	entries/comptia-cloud-essentials.json
+ovpx8drnxm	CompTIA Cloud+	specific	entries/comptia-cloud.json
+jt8g58jx2r	CompTIA Convergence Technologies Professional (CTP+)	specific	entries/comptia-convergence-technologies-professional-ctp.json
+z3axh23kba	CompTIA Cybersecurity Analyst (CySA+)	specific	entries/comptia-cybersecurity-analyst-cysa.json
+wibsw5qt4e	CompTIA Digital Home Technology Integrator (DHTI+)	specific	entries/comptia-digital-home-technology-integrator-dhti.json
+emjyqi3ut1	CompTIA e-Biz+	specific	entries/comptia-e-biz.json
+aluq16eye4	CompTIA Green IT Specialist	specific	entries/comptia-green-it-specialist.json
+xs0jjgnsp0	CompTIA Healthcare IT Technician	specific	entries/comptia-healthcare-it-technician.json
+c5fg11huaj	CompTIA HTI+	specific	entries/comptia-hti.json
+zf1upthxp4	CompTIA i-Net+	specific	entries/comptia-i-net.json
+cvncqzrng9	CompTIA Instructor+	specific	entries/comptia-instructor.json
+ci0hw5wlyl	CompTIA IT for Sales	specific	entries/comptia-it-for-sales.json
+tdarv8o1wa	CompTIA IT Fundamentals+	specific	entries/comptia-it-fundamentals.json
+un5r6w212a	CompTIA IT Operations Specialist (CIOS)	specific	entries/comptia-it-operations-specialist-cios.json
+ifirs2vzts	CompTIA Linux Network Professional (CLNP)	specific	entries/comptia-linux-network-professional-clnp.json
+gqb5jwvqcb	CompTIA Linux+	specific	entries/comptia-linux.json
+acfu9bmi50	CompTIA Mobile App Security+	specific	entries/comptia-mobile-app-security.json
+ffswfagi3s	CompTIA Mobility+	specific	entries/comptia-mobility.json
+mjwjw88dyq	CompTIA Network Infrastructure Professional (CNIP)	specific	entries/comptia-network-infrastructure-professional-cnip.json
+txhnnt41tv	CompTIA Network Security Professional (CNSP)	specific	entries/comptia-network-security-professional-cnsp.json
+gmdxzrk08v	CompTIA Network Vulnerability Assessment Professional (CNVP)	specific	entries/comptia-network-vulnerability-assessment-professional-cnvp.json
+ul3so26weo	CompTIA Network+	specific	entries/comptia-network.json
+k0wkattl1v	CompTIA PenTest+	specific	entries/comptia-pentest.json
+zcz2dx5vap	CompTIA Printing and Document Imaging (PDI+)	specific	entries/comptia-printing-and-document-imaging-pdi.json
+f7slcl9ko2	CompTIA RFID+	specific	entries/comptia-rfid.json
+wjqw8cmzsy	CompTIA Secure Cloud Professional (CSCP)	specific	entries/comptia-secure-cloud-professional-cscp.json
+olpo2hovmd	CompTIA Secure Infrastructure Specialist (CSIS)	specific	entries/comptia-secure-infrastructure-specialist-csis.json
+wohf9s8iwv	CompTIA Security Analytics Expert (CSAE)	specific	entries/comptia-security-analytics-expert-csae.json
+o5qa292ktr	CompTIA Security Analytics Professional (CSAP)	specific	entries/comptia-security-analytics-professional-csap.json
+v5vmonh4ff	CompTIA Security Infrastructure Expert (CSIE)	specific	entries/comptia-security-infrastructure-expert-csie.json
+tnfsxl3lm8	CompTIA Security+	specific	entries/comptia-security.json
+baeme4up8o	CompTIA Storage+	specific	entries/comptia-storage.json
+tfm5m47iys	CompTIA Systems Support Specialist (CSSS)	specific	entries/comptia-systems-support-specialist-csss.json
+k52l073vpj	Crestron Certified Programmer	specific	entries/crestron-certified-programmer.json
+eih0aqmpu3	GIAC certification	umbrella	entries/giac-certification.json
+pq42hvufy2	GIAC Certified Enterprise Defender	specific	entries/giac-certified-enterprise-defender.json
+jk0rqdzfvm	GIAC Cyber Threat Intelligence	specific	entries/giac-cyber-threat-intelligence.json
+egvx42nrk9	GIAC Exploit Researcher and Advanced Penetration Tester	specific	entries/giac-exploit-researcher-and-advanced-penetration-tester.json
+ykb600q8nh	GIAC Global Industrial Cyber Security Professional	specific	entries/giac-global-industrial-cyber-security-professional.json
+yzs0o2yag0	GIAC Information Security Fundamentals	specific	entries/giac-information-security-fundamentals.json
+ann0e23wl0	GIAC Network Forensic Analyst	specific	entries/giac-network-forensic-analyst.json
+dafshgcy36	GIAC Penetration Tester	specific	entries/giac-penetration-tester.json
+tcx8kv8y3a	GIAC Security Essentials	specific	entries/giac-security-essentials.json
+nkhez0wy8j	GIAC Web Application Defender	specific	entries/giac-web-application-defender.json
+fa4qvajtul	GIAC Web Application Penetration Tester	specific	entries/giac-web-application-penetration-tester.json
+x1cp602sqc	Google Advanced Data Analytics Professional Certificate	specific	entries/google-advanced-data-analytics-professional-certificate.json
+e4ljk8rers	Google Analytics Certification	specific	entries/google-analytics-certification.json
+dsddp34vlp	Google Business Intelligence Professional Certificate	specific	entries/google-business-intelligence-professional-certificate.json
+q2y8frnhu6	Google Cloud Certified Associate Cloud Engineer	specific	entries/google-cloud-certified-associate-cloud-engineer.json
+pvmo8ygfo3	Google Cloud Certified Professional Cloud Architect	specific	entries/google-cloud-certified-professional-cloud-architect.json
+tt76yf3m2f	Google Cybersecurity Professional Certificate	specific	entries/google-cybersecurity-professional-certificate.json
+f3n219brdd	Google Data Analytics Professional Certificate	specific	entries/google-data-analytics-professional-certificate.json
+vts8d13qh1	Google IT Automation with Python Professional Certificate	specific	entries/google-it-automation-with-python-professional-certificate.json
+ixu1vllk3q	Google IT Support Professional Certificate	specific	entries/google-it-support-professional-certificate.json
+wy0q8xbf4z	International Computer Driving Licence	specific	entries/international-computer-driving-licence.json
+xd7nfb93av	ITIL Expert	specific	entries/itil-expert.json
+zby81z4yta	ITIL Foundation	specific	entries/itil-foundation.json
+bw036vx6zi	ITIL Practitioner	specific	entries/itil-practitioner.json
+hpg7t7u5sv	Microsoft Azure certification	umbrella	entries/microsoft-azure-certification.json
+vv3lsr21xz	Microsoft Certified Systems Administrator	specific	entries/microsoft-certified-systems-administrator.json
+xc9mvji89z	Microsoft Certified: Azure Fundamentals	specific	entries/microsoft-certified-azure-fundamentals.json
+kwufaumq0z	Microsoft Certified: Azure Solutions Architect Expert	specific	entries/microsoft-certified-azure-solutions-architect-expert.json
+t3dlt6dor2	Microsoft Dynamics 365 Field Service certification	specific	entries/microsoft-dynamics-365-field-service-certification.json
+qrwo2ay5y4	Oracle Certified Associate	specific	entries/oracle-certified-associate.json
+ure2de6dt6	Oracle Certified Java Programmer	specific	entries/oracle-certified-java-programmer.json
+lnsvne509a	Oracle Certified Master	specific	entries/oracle-certified-master.json
+lmvdc9t3aj	Oracle Database 11g Administrator Certified Associate	specific	entries/oracle-database-11g-administrator-certified-associate.json
+lkqe98eqaw	Red Hat certification	umbrella	entries/red-hat-certification.json
+kl3e9v6s3q	Red Hat Certified Engineer	specific	entries/red-hat-certified-engineer.json
+r4am92qptf	SACA Certified Industry 4.0 IIoT Net Data	specific	entries/saca-certified-industry-4-0-iiot-net-data.json
+iq07ybp2b0	Security Certified Network Architect	specific	entries/security-certified-network-architect.json
+e8nbmkyy87	Web programming certificate	umbrella	entries/web-programming-certificate.json
+bvcabvu52j	Web technologies certificate	umbrella	entries/web-technologies-certificate.json
