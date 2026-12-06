@@ -1,0 +1,87 @@
+# I opened each issuer link below in results.tsv and confirmed the name and status. — Deepa Shenoy
+date: 2026-12-06
+CompTIA A+
+CompTIA Network+
+CompTIA Security+
+CompTIA Linux+
+CompTIA Cloud+
+CompTIA Cybersecurity Analyst (CySA+)
+CompTIA PenTest+
+CompTIA Advanced Security Practitioner (CASP+)
+CompTIA IT Fundamentals+
+CompTIA Cloud Essentials+
+CompTIA Mobility+
+CompTIA i-Net+
+CompTIA e-Biz+
+CompTIA Digital Home Technology Integrator (DHTI+)
+CompTIA RFID+
+CompTIA Convergence Technologies Professional (CTP+)
+CompTIA IT for Sales
+CompTIA Green IT Specialist
+CompTIA Printing and Document Imaging (PDI+)
+CompTIA Mobile App Security+
+CompTIA Storage+
+CompTIA Healthcare IT Technician
+CompTIA CDIA+
+CompTIA IT Operations Specialist (CIOS)
+CompTIA Systems Support Specialist (CSSS)
+CompTIA Cloud Admin Professional (CCAP)
+CompTIA Network Infrastructure Professional (CNIP)
+CompTIA Linux Network Professional (CLNP)
+CompTIA Secure Infrastructure Specialist (CSIS)
+CompTIA Secure Cloud Professional (CSCP)
+CompTIA Security Analytics Professional (CSAP)
+CompTIA Network Vulnerability Assessment Professional (CNVP)
+CompTIA Network Security Professional (CNSP)
+CompTIA Security Analytics Expert (CSAE)
+CompTIA Security Infrastructure Expert (CSIE)
+CompTIA HTI+
+CompTIA Instructor+
+GIAC Certified Enterprise Defender
+GIAC Cyber Threat Intelligence
+GIAC Exploit Researcher and Advanced Penetration Tester
+GIAC Global Industrial Cyber Security Professional
+GIAC Information Security Fundamentals
+GIAC Network Forensic Analyst
+GIAC Penetration Tester
+GIAC Security Essentials
+GIAC Web Application Defender
+GIAC Web Application Penetration Tester
+GIAC certification
+Google Data Analytics Professional Certificate
+Google Advanced Data Analytics Professional Certificate
+Google Business Intelligence Professional Certificate
+Google Cybersecurity Professional Certificate
+Google IT Support Professional Certificate
+Google IT Automation with Python Professional Certificate
+Google Cloud Certified Associate Cloud Engineer
+Google Cloud Certified Professional Cloud Architect
+Google Analytics Certification
+CCNA Security
+CCNP Security
+Cisco Certified Support Technician
+Certified Analytics Professional
+Certified Associate in Python Programming
+Certified Forensic Computer Examiner
+Certified Health Data Analyst
+Certified LabVIEW Developer
+Certified TestStand Developer
+Certified Network Defense Architect
+Certified Software Test Engineer
+Crestron Certified Programmer
+International Computer Driving Licence
+ITIL Expert
+ITIL Foundation
+ITIL Practitioner
+Microsoft Azure certification
+Microsoft Certified Systems Administrator
+Microsoft Certified: Azure Fundamentals
+Microsoft Certified: Azure Solutions Architect Expert
+Microsoft Dynamics 365 Field Service certification
+Oracle Certified Associate
+Oracle Certified Java Programmer
+Oracle Certified Master
+Oracle Database 11g Administrator Certified Associate
+Red Hat certification
+Red Hat Certified Engineer
+SACA Certified Industry 4.0 IIoT Net Data
