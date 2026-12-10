@@ -162,6 +162,56 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:GIAC (Global Information Assurance Certification)",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://www.giac.org/certifications/network-forensic-analyst-gnfa/",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "GIAC (Global Information Assurance Certification)",
+    "url": "https://www.giac.org/",
+    "type": "professional-body",
+    "country": "US"
+   },
+   "note": "perform advanced analysis of network forensic artifacts"
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://www.giac.org/certifications/network-forensic-analyst-gnfa/; status active."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "GIAC Network Forensic Analyst (GNFA)",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "GIAC (Global Information Assurance Certification)",
+    "type": "professional-body",
+    "country": "US",
+    "url": "https://www.giac.org/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "active",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://www.giac.org/certifications/network-forensic-analyst-gnfa/",
+    "verification": "page-read",
+    "retrieved": "2026-12-06",
+    "snippet": "perform advanced analysis of network forensic artifacts"
+   }
+  ]
+ }
 }

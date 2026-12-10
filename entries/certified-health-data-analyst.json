@@ -162,6 +162,55 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:American Health Information Management Association (AHIMA)",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://ahima.org/certification-careers/certification-exams/chda/",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "American Health Information Management Association (AHIMA)",
+    "url": "https://www.ahima.org/",
+    "type": "professional-body",
+    "country": "US"
+   }
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://ahima.org/certification-careers/certification-exams/chda/; status active."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "Certified Health Data Analyst (CHDA)",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "American Health Information Management Association (AHIMA)",
+    "type": "professional-body",
+    "country": "US",
+    "url": "https://www.ahima.org/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "active",
+  "status_note": "AHIMA reports pass rates through 2025.",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://ahima.org/certification-careers/certification-exams/chda/",
+    "verification": "page-read",
+    "retrieved": "2026-12-06"
+   }
+  ]
+ }
 }

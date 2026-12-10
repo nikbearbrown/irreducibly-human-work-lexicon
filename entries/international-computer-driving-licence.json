@@ -269,6 +269,55 @@
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown",
    "note": "Drivering is malformed; the title uses Driving."
+  },
+  {
+   "field": "certification",
+   "by": "source:ICDL Foundation",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://icdl.org/about-us/",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "ICDL Foundation",
+    "url": "https://icdl.org/",
+    "type": "nonprofit",
+    "country": "INT"
+   }
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://icdl.org/about-us/; status active."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "International Certification of Digital Literacy (ICDL)",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "ICDL Foundation",
+    "type": "nonprofit",
+    "country": "INT",
+    "url": "https://icdl.org/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "active",
+  "status_note": "Renamed: 'Computer Driving Licence' is the old name (formerly ECDL in Europe).",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://icdl.org/about-us/",
+    "verification": "page-read",
+    "retrieved": "2026-12-06"
+   }
+  ]
+ }
 }

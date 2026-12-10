@@ -134,6 +134,55 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:NI (National Instruments)",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://www.ni.com/en/shop/services/education-services/certification-program.html",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "NI (National Instruments)",
+    "url": "https://www.ni.com/",
+    "type": "vendor",
+    "country": "US"
+   }
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://www.ni.com/en/shop/services/education-services/certification-program.html; status active."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "Certified LabVIEW Developer (CLD)",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "NI (National Instruments)",
+    "type": "vendor",
+    "country": "US",
+    "url": "https://www.ni.com/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "active",
+  "status_note": "Valid 3 years. NI paused its online exam platform after 2025-03-31; in-person exams by email.",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://www.ni.com/en/shop/services/education-services/certification-program.html",
+    "verification": "page-read",
+    "retrieved": "2026-12-06"
+   }
+  ]
+ }
 }

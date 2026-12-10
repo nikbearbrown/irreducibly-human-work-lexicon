@@ -154,6 +154,55 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:Cisco",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/support-technician.html",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "Cisco",
+    "url": "https://www.cisco.com/",
+    "type": "vendor",
+    "country": "US"
+   }
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://www.cisco.com/site/us/en/learn/training-certifications/certifications/support-technician.html; status active."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "Cisco Certified Support Technician (CCST)",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "Cisco",
+    "type": "vendor",
+    "country": "US",
+    "url": "https://www.cisco.com/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "active",
+  "status_note": "A family of three: CCST Networking, CCST Cybersecurity, CCST IT Support. Entry does not say which.",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/support-technician.html",
+    "verification": "page-read",
+    "retrieved": "2026-12-06"
+   }
+  ]
+ }
 }

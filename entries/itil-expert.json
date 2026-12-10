@@ -164,6 +164,61 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:PeopleCert (owner of ITIL)",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "PeopleCert (owner of ITIL)",
+    "url": "https://www.peoplecert.org/",
+    "type": "other",
+    "country": "GB"
+   }
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://www.peoplecert.org/browse-certifications/it-governance-and-service-management; status retired."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "ITIL Expert (ITIL v3)",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "PeopleCert (owner of ITIL)",
+    "type": "other",
+    "country": "GB",
+    "url": "https://www.peoplecert.org/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "retired",
+  "status_note": "ITIL v3 top level; no longer offered. v3 Expert holders move to ITIL (Version 5) via the Managing Professional Transition module.",
+  "related": [
+   {
+    "relation": "replaced-by",
+    "name": "ITIL Managing Professional Transition (Version 5)"
+   }
+  ],
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management",
+    "verification": "page-read",
+    "retrieved": "2026-12-06"
+   }
+  ]
+ }
 }

@@ -163,6 +163,63 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:PeopleCert (owner of ITIL)",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://peoplecert.org/news-and-announcements/itil-version-5-explained",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "PeopleCert (owner of ITIL)",
+    "url": "https://www.peoplecert.org/",
+    "type": "other",
+    "country": "GB"
+   },
+   "note": "An official retirement date for ITIL 4 has not been announced"
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://peoplecert.org/news-and-announcements/itil-version-5-explained; status being-replaced."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "ITIL Foundation (Version 5)",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "PeopleCert (owner of ITIL)",
+    "type": "other",
+    "country": "GB",
+    "url": "https://www.peoplecert.org/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "being-replaced",
+  "status_note": "ITIL (Version 5) launched 2026-02-12. ITIL 4 Foundation still offered in parallel; no retirement date announced.",
+  "related": [
+   {
+    "relation": "replaced-by",
+    "name": "ITIL Foundation (Version 5)"
+   }
+  ],
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://peoplecert.org/news-and-announcements/itil-version-5-explained",
+    "verification": "page-read",
+    "retrieved": "2026-12-06",
+    "snippet": "An official retirement date for ITIL 4 has not been announced"
+   }
+  ]
+ }
 }
