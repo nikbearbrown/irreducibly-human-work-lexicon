@@ -192,6 +192,55 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:Quality Assurance Institute (QAI) / Software Certifications",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://www.softwarecertifications.org",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "Quality Assurance Institute (QAI) / Software Certifications",
+    "url": "https://www.softwarecertifications.org/",
+    "type": "other",
+    "country": "US"
+   }
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://www.softwarecertifications.org; status active."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "Certified Software Tester (CSTE)",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "Quality Assurance Institute (QAI) / Software Certifications",
+    "type": "other",
+    "country": "US",
+    "url": "https://www.softwarecertifications.org/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "active",
+  "status_note": "Renamed: issuer now calls it 'Certified Software Tester'. Entry uses the old name.",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://www.softwarecertifications.org",
+    "verification": "page-read",
+    "retrieved": "2026-12-06"
+   }
+  ]
+ }
 }

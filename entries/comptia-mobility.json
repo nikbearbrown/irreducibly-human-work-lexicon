@@ -202,6 +202,33 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:CompTIA",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://partners.comptia.org/certifications/mobility",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "CompTIA",
+    "url": "https://www.comptia.org/",
+    "type": "industry-association",
+    "country": "US"
+   },
+   "note": "The CompTIA Mobility+ certification retired on December 15, 2017."
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://partners.comptia.org/certifications/mobility; status retired."
   }
  ],
  "certification_scope": "single-issuer",
@@ -211,8 +238,9 @@
    {
     "kind": "issuer",
     "url": "https://partners.comptia.org/certifications/mobility",
-    "verification": "search-results-only",
-    "snippet": "the CompTIA Mobility+ certification retired on December 15, 2017, and the organization will not renew or replace this certification exam."
+    "verification": "page-read",
+    "retrieved": "2026-12-06",
+    "snippet": "The CompTIA Mobility+ certification retired on December 15, 2017."
    },
    {
     "kind": "issuer",
@@ -237,7 +265,7 @@
   "requirements": "At launch (2013): no prerequisites; CompTIA recommended 18 months of experience in a mobile environment; a 100-question, 90-minute exam. Exam topics: over-the-air technologies, network infrastructure, mobile device management, security and troubleshooting.",
   "specificity": "specific-credential",
   "status": "retired",
-  "status_note": "Retired on 15 December 2017; existing holders keep it for life, per CompTIA's partner page.",
+  "status_note": "Retired 2017-12-15; holders certified for life",
   "fields": [
    {
     "label": "information technology"
@@ -257,7 +285,7 @@
     "name": "CompTIA",
     "type": "industry-association",
     "country": "US",
-    "url": "https://partners.comptia.org/"
+    "url": "https://www.comptia.org/"
    }
   ]
  }

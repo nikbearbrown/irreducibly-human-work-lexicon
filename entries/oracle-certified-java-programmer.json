@@ -190,6 +190,55 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:Oracle University (Japan)",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://www.oracle.com/jp/education/certification/certifications-list/",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "Oracle University (Japan)",
+    "url": "https://www.oracle.com/",
+    "type": "vendor",
+    "country": "JP"
+   }
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://www.oracle.com/jp/education/certification/certifications-list/; status active."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "Oracle Certified Java Programmer (Bronze / Silver / Gold)",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "Oracle University (Japan)",
+    "type": "vendor",
+    "country": "JP",
+    "url": "https://www.oracle.com/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "active",
+  "status_note": "This exact name is Oracle Japan's Java track; SE 25 Silver/Gold listed, older SE versions being withdrawn.",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://www.oracle.com/jp/education/certification/certifications-list/",
+    "verification": "page-read",
+    "retrieved": "2026-12-06"
+   }
+  ]
+ }
 }

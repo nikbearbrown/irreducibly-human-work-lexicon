@@ -163,6 +163,55 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:PeopleCert (owner of ITIL)",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://www.peoplecert.org/en/pages/itil4-practices",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "PeopleCert (owner of ITIL)",
+    "url": "https://www.peoplecert.org/",
+    "type": "other",
+    "country": "GB"
+   }
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://www.peoplecert.org/en/pages/itil4-practices; status active."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "ITIL 4 Practitioner (practice modules)",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "PeopleCert (owner of ITIL)",
+    "type": "other",
+    "country": "GB",
+    "url": "https://www.peoplecert.org/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "active",
+  "status_note": "Ambiguous: the old single 'ITIL Practitioner' (v3 era) is gone; ITIL 4 now has many 'ITIL 4 Practitioner: <practice>' modules.",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://www.peoplecert.org/en/pages/itil4-practices",
+    "verification": "page-read",
+    "retrieved": "2026-12-06"
+   }
+  ]
+ }
 }

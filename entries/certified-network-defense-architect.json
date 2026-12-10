@@ -156,6 +156,55 @@
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown",
    "note": "Architecture is a discipline; the credential title certifies an Architect."
+  },
+  {
+   "field": "certification",
+   "by": "source:EC-Council",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://cert.eccouncil.org/cnda.html",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "EC-Council",
+    "url": "https://www.eccouncil.org/",
+    "type": "other",
+    "country": "US"
+   }
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://cert.eccouncil.org/cnda.html; status active."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "Certified Network Defence Architect (CNDA)",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "EC-Council",
+    "type": "other",
+    "country": "US",
+    "url": "https://www.eccouncil.org/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "active",
+  "status_note": "Issuer spells it 'Defence'. No exam: awarded to CEH holders who work for government or military.",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://cert.eccouncil.org/cnda.html",
+    "verification": "page-read",
+    "retrieved": "2026-12-06"
+   }
+  ]
+ }
 }
