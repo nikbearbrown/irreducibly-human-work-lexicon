@@ -162,6 +162,57 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:Google",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://grow.google/sitemap",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "Google",
+    "url": "https://grow.google/",
+    "type": "vendor",
+    "country": "US"
+   },
+   "note": "Business Intelligence"
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://grow.google/sitemap; status active."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "Google Career Certificate: Business Intelligence",
+  "credential_type": "certificate-program",
+  "issuers": [
+   {
+    "name": "Google",
+    "type": "vendor",
+    "country": "US",
+    "url": "https://grow.google/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "active",
+  "status_note": "Google's own site lists it under Google Career Certificates; issuer names it by field only ('Business Intelligence'); 'Professional Certificate' is the Coursera wording",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://grow.google/sitemap",
+    "verification": "page-read",
+    "retrieved": "2026-12-06",
+    "snippet": "Business Intelligence"
+   }
+  ]
+ }
 }

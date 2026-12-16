@@ -93,6 +93,55 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "2026-10-29-review-3b-opus"
+  },
+  {
+   "field": "certification",
+   "by": "source:CompTIA",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://www.comptia.org/blog/comptia-ctt-a-certification-for-a-special-kind-of-trainer",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "CompTIA",
+    "url": "https://www.comptia.org/",
+    "type": "industry-association",
+    "country": "US"
+   }
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://www.comptia.org/blog/comptia-ctt-a-certification-for-a-special-kind-of-trainer; status retired."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "CompTIA Certified Technical Trainer (CTT+)",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "CompTIA",
+    "type": "industry-association",
+    "country": "US",
+    "url": "https://www.comptia.org/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "retired",
+  "status_note": "CompTIA has no 'Instructor+'; its trainer credential is CTT+, retired in 2023. Entry name assumed to mean CTT+.",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://www.comptia.org/blog/comptia-ctt-a-certification-for-a-special-kind-of-trainer",
+    "verification": "page-read",
+    "retrieved": "2026-12-06"
+   }
+  ]
+ }
 }

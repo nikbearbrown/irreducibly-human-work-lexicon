@@ -135,6 +135,57 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:CompTIA",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://help.comptia.org/hc/en-us/articles/10830728209300-Which-CompTIA-Certifications-Have-Been-Retired",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "CompTIA",
+    "url": "https://www.comptia.org/",
+    "type": "industry-association",
+    "country": "US"
+   },
+   "note": "The following CompTIA certifications have been retired and are no longer available."
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://help.comptia.org/hc/en-us/articles/10830728209300-Which-CompTIA-Certifications-Have-Been-Retired; status retired."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "Healthcare IT Technician",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "CompTIA",
+    "type": "industry-association",
+    "country": "US",
+    "url": "https://www.comptia.org/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "retired",
+  "status_note": "Listed on CompTIA's retired page, year retired 2017; holders certified for life",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://help.comptia.org/hc/en-us/articles/10830728209300-Which-CompTIA-Certifications-Have-Been-Retired",
+    "verification": "page-read",
+    "retrieved": "2026-12-06",
+    "snippet": "The following CompTIA certifications have been retired and are no longer available."
+   }
+  ]
+ }
 }

@@ -162,6 +162,55 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:Google Cloud",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://cloud.google.com/certification/cloud-architect",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "Google Cloud",
+    "url": "https://cloud.google.com/",
+    "type": "vendor",
+    "country": "US"
+   }
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://cloud.google.com/certification/cloud-architect; status active."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "Professional Cloud Architect (Google Cloud certification)",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "Google Cloud",
+    "type": "vendor",
+    "country": "US",
+    "url": "https://cloud.google.com/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "active",
+  "status_note": "Listed under Professional certifications as 'Cloud Architect'",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://cloud.google.com/certification/cloud-architect",
+    "verification": "page-read",
+    "retrieved": "2026-12-06"
+   }
+  ]
+ }
 }

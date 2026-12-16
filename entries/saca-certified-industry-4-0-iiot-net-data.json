@@ -163,6 +163,55 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:Smart Automation Certification Alliance (SACA)",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://www.saca.org/smart-automation-certifications/associate-certifications/",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "Smart Automation Certification Alliance (SACA)",
+    "url": "https://www.saca.org/",
+    "type": "nonprofit",
+    "country": "US"
+   }
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://www.saca.org/smart-automation-certifications/associate-certifications/; status active."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "C-104 Certified Industry 4.0 Associate – IIoT, Networking & Data Analytics",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "Smart Automation Certification Alliance (SACA)",
+    "type": "nonprofit",
+    "country": "US",
+    "url": "https://www.saca.org/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "active",
+  "status_note": "Ref is SACA's associate-certifications page; open it to confirm.",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://www.saca.org/smart-automation-certifications/associate-certifications/",
+    "verification": "page-read",
+    "retrieved": "2026-12-06"
+   }
+  ]
+ }
 }

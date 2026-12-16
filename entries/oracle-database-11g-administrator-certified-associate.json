@@ -156,6 +156,55 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:Oracle University",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://learn.oracle.com/education/html/pages/OracleDatabaseRecertificationUpgradePaths.pdf",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "Oracle University",
+    "url": "https://education.oracle.com/",
+    "type": "vendor",
+    "country": "US"
+   }
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://learn.oracle.com/education/html/pages/OracleDatabaseRecertificationUpgradePaths.pdf; status retired."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "Oracle Database 11g Administrator Certified Associate",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "Oracle University",
+    "type": "vendor",
+    "country": "US",
+    "url": "https://education.oracle.com/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "retired",
+  "status_note": "Oracle lists 11g credentials among retired ones and gives upgrade paths to keep them active; exam 1Z0-052 ended 2019-12-31.",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://learn.oracle.com/education/html/pages/OracleDatabaseRecertificationUpgradePaths.pdf",
+    "verification": "page-read",
+    "retrieved": "2026-12-06"
+   }
+  ]
+ }
 }

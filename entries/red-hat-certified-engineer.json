@@ -155,6 +155,55 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:Red Hat",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://redhat.com/certification/rhce",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "Red Hat",
+    "url": "https://www.redhat.com/",
+    "type": "vendor",
+    "country": "US"
+   }
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://redhat.com/certification/rhce; status active."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "Red Hat Certified Engineer (RHCE)",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "Red Hat",
+    "type": "vendor",
+    "country": "US",
+    "url": "https://www.redhat.com/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "active",
+  "status_note": "Red Hat also now lists 'RHCE in Enterprise Linux'; check which name the main page uses.",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://redhat.com/certification/rhce",
+    "verification": "page-read",
+    "retrieved": "2026-12-06"
+   }
+  ]
+ }
 }

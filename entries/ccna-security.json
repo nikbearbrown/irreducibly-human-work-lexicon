@@ -269,6 +269,61 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-muse-spark-1-3-xhigh"
+  },
+  {
+   "field": "certification",
+   "by": "source:Cisco",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/retired.html",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "Cisco",
+    "url": "https://www.cisco.com/",
+    "type": "vendor",
+    "country": "US"
+   }
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://www.cisco.com/site/us/en/learn/training-certifications/exams/retired.html; status retired."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "CCNA Security",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "Cisco",
+    "type": "vendor",
+    "country": "US",
+    "url": "https://www.cisco.com/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "retired",
+  "status_note": "Retired 2020-02-24 when Cisco merged its CCNA tracks into one CCNA; Cisco lists the old exams on its retired-exams page.",
+  "related": [
+   {
+    "relation": "replaced-by",
+    "name": "Cisco Certified Network Associate (CCNA)"
+   }
+  ],
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/retired.html",
+    "verification": "page-read",
+    "retrieved": "2026-12-06"
+   }
+  ]
+ }
 }

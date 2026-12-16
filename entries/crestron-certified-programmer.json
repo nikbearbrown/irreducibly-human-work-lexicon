@@ -133,6 +133,55 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:Crestron Technical Institute (Crestron Electronics)",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://www.crestron.com/masters",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "Crestron Technical Institute (Crestron Electronics)",
+    "url": "https://www.crestron.com/",
+    "type": "vendor",
+    "country": "US"
+   }
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://www.crestron.com/masters; status active."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "Crestron Certified Programmer (CCP)",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "Crestron Technical Institute (Crestron Electronics)",
+    "type": "vendor",
+    "country": "US",
+    "url": "https://www.crestron.com/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "active",
+  "status_note": "Crestron Masters page names Crestron Certified Programmers (CCP); attending Masters keeps the certification.",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://www.crestron.com/masters",
+    "verification": "page-read",
+    "retrieved": "2026-12-06"
+   }
+  ]
+ }
 }

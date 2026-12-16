@@ -163,6 +163,57 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:CompTIA",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://www.comptia.org/en-us/resources/stackables/",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "CompTIA",
+    "url": "https://www.comptia.org/",
+    "type": "industry-association",
+    "country": "US"
+   },
+   "note": "Stackable certifications demonstrate that you've earned multiple CompTIA certifications"
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://www.comptia.org/en-us/resources/stackables/; status active."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "CompTIA Linux Network Professional",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "CompTIA",
+    "type": "industry-association",
+    "country": "US",
+    "url": "https://www.comptia.org/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "active",
+  "status_note": "Stackable certification earned by holding the component certifications; no separate exam",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://www.comptia.org/en-us/resources/stackables/",
+    "verification": "page-read",
+    "retrieved": "2026-12-06",
+    "snippet": "Stackable certifications demonstrate that you've earned multiple CompTIA certifications"
+   }
+  ]
+ }
 }

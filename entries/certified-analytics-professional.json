@@ -165,6 +165,57 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-muse-spark-1-3-xhigh"
+  },
+  {
+   "field": "certification",
+   "by": "source:INFORMS",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://www.certifiedanalytics.org/faq.php",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "INFORMS",
+    "url": "https://www.certifiedanalytics.org/",
+    "type": "professional-body",
+    "country": "US"
+   },
+   "note": "CAP certification comes in three levels"
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://www.certifiedanalytics.org/faq.php; status active."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "Certified Analytics Professional (CAP)",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "INFORMS",
+    "type": "professional-body",
+    "country": "US",
+    "url": "https://www.certifiedanalytics.org/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "active",
+  "status_note": "Now three levels: CAP-Essentials, CAP-Pro, CAP-Expert.",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://www.certifiedanalytics.org/faq.php",
+    "verification": "page-read",
+    "retrieved": "2026-12-06",
+    "snippet": "CAP certification comes in three levels"
+   }
+  ]
+ }
 }

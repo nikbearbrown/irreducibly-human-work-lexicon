@@ -314,6 +314,32 @@
    "outcome": "supports",
    "date": "2026-10-31",
    "run": "2026-10-31-desc-check-a"
+  },
+  {
+   "field": "certification",
+   "by": "source:International Association of Computer Investigative Specialists (IACIS)",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://www.iacis.com/certification/cfce",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "International Association of Computer Investigative Specialists (IACIS)",
+    "url": "https://www.iacis.com/",
+    "type": "nonprofit",
+    "country": "US"
+   }
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://www.iacis.com/certification/cfce; status active."
   }
  ],
  "certification_scope": "single-issuer",
@@ -323,8 +349,8 @@
    {
     "kind": "issuer",
     "url": "https://www.iacis.com/certification/cfce",
-    "verification": "search-results-only",
-    "snippet": "The CFCE is a Windows-focused digital forensics credential run by IACIS, a volunteer non-profit."
+    "verification": "page-read",
+    "retrieved": "2026-12-06"
    },
    {
     "kind": "wikipedia",
@@ -383,6 +409,8 @@
    "title": "Certified forensic computer examiner",
    "url": "https://en.wikipedia.org/wiki/Certified_forensic_computer_examiner",
    "match": "manual"
-  }
+  },
+  "status": "active",
+  "status_note": "Two phases: peer review then certification; recertify every 3 years."
  }
 }

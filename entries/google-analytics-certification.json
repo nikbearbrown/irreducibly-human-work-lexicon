@@ -134,6 +134,57 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:Google",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://support.google.com/analytics/answer/15440208",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "Google",
+    "url": "https://skillshop.withgoogle.com/",
+    "type": "vendor",
+    "country": "US"
+   },
+   "note": "Google Analytics currently offers 4 training courses and a certification."
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://support.google.com/analytics/answer/15440208; status active."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "Google Analytics Certification",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "Google",
+    "type": "vendor",
+    "country": "US",
+    "url": "https://skillshop.withgoogle.com/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "active",
+  "status_note": "Free assessment on Google Skillshop; formerly Google Analytics Individual Qualification (GAIQ)",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://support.google.com/analytics/answer/15440208",
+    "verification": "page-read",
+    "retrieved": "2026-12-06",
+    "snippet": "Google Analytics currently offers 4 training courses and a certification."
+   }
+  ]
+ }
 }

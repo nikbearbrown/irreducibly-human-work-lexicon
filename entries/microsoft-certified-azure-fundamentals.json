@@ -133,6 +133,55 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:Microsoft",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://learn.microsoft.com/credentials/certifications/azure-fundamentals/",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "Microsoft",
+    "url": "https://learn.microsoft.com/",
+    "type": "vendor",
+    "country": "US"
+   }
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://learn.microsoft.com/credentials/certifications/azure-fundamentals/; status active."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "Microsoft Certified: Azure Fundamentals",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "Microsoft",
+    "type": "vendor",
+    "country": "US",
+    "url": "https://learn.microsoft.com/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "active",
+  "status_note": "Exam AZ-900.",
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://learn.microsoft.com/credentials/certifications/azure-fundamentals/",
+    "verification": "page-read",
+    "retrieved": "2026-12-06"
+   }
+  ]
+ }
 }

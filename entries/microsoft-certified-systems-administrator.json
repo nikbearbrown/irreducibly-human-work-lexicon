@@ -156,6 +156,61 @@
    "outcome": "supports",
    "date": "2026-10-29",
    "run": "external-2026-10-29-gpt-6-unknown"
+  },
+  {
+   "field": "certification",
+   "by": "source:Microsoft",
+   "action": "matched_source",
+   "kind": "issuer",
+   "verification": "page-read",
+   "outcome": "supports",
+   "ref": "https://learn.microsoft.com/en-ca/certifications/posts/mcsa-mcsd-mcse-certifications-retire-with-continued-investment-to-role-based-certifications",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "organization": {
+    "name": "Microsoft",
+    "url": "https://learn.microsoft.com/",
+    "type": "vendor",
+    "country": "US"
+   }
+  },
+  {
+   "field": "certification",
+   "by": "human:deepa-shenoy",
+   "action": "checked",
+   "outcome": "supports",
+   "date": "2026-12-06",
+   "run": "2026-12-credential-check-deepa",
+   "note": "Opened https://learn.microsoft.com/en-ca/certifications/posts/mcsa-mcsd-mcse-certifications-retire-with-continued-investment-to-role-based-certifications; status retired."
   }
- ]
+ ],
+ "credential": {
+  "official_name": "Microsoft Certified Systems Administrator (MCSA)",
+  "credential_type": "certification",
+  "issuers": [
+   {
+    "name": "Microsoft",
+    "type": "vendor",
+    "country": "US",
+    "url": "https://learn.microsoft.com/"
+   }
+  ],
+  "specificity": "specific-credential",
+  "status": "retired",
+  "status_note": "Old Windows 2000/2003 credential, replaced by MCSA (Solutions Associate), whose exams all retired 2021-01-31.",
+  "related": [
+   {
+    "relation": "replaced-by",
+    "name": "Microsoft role-based certifications"
+   }
+  ],
+  "sources": [
+   {
+    "kind": "issuer",
+    "url": "https://learn.microsoft.com/en-ca/certifications/posts/mcsa-mcsd-mcse-certifications-retire-with-continued-investment-to-role-based-certifications",
+    "verification": "page-read",
+    "retrieved": "2026-12-06"
+   }
+  ]
+ }
 }
