@@ -6,7 +6,7 @@
 
 ## Abstract
 
-A job posting that asks for Postgres and a syllabus that names PostgreSQL can refer to the same technology. Neither mention independently validates a definition, shows that a worker uses the tool, or establishes student proficiency. The Irreducibly Human Work Lexicon separates a concept's identifier and matching rules from evidence for particular assertions about it. We describe its implementation and audit a pinned repository snapshot containing 3,754 canonical concepts and 17,229 assertion fields. The repository counts 1,455 assertions (8.45%) as backed by recorded source matches. None has a named human check, and no entry is independently reviewed. A documented match to the wrong sense illustrates why source backing is not validation. These are measures of the state of the resource, not of its accuracy or the labor market. We propose a held-out evaluation of both mention-to-concept matching and the usefulness of claim-level provenance for reviewers.
+A job posting that asks for Postgres and a syllabus that names PostgreSQL can refer to the same technology. Neither mention independently validates a definition, shows that a worker uses the tool, or establishes student proficiency. The Irreducibly Human Work Lexicon separates a concept's identifier and matching rules from evidence for particular assertions about it. We describe its implementation and audit a pinned repository snapshot containing 3,754 canonical concepts and 17,229 assertion fields. At that snapshot the repository counts 1,455 assertions (8.45%) as backed by recorded source matches. None has a named human check, and no entry is independently reviewed. A later credential check added a named human check to 80 credential claims; no entry is yet independently reviewed. A documented match to the wrong sense illustrates why source backing is not validation. These are measures of the state of the resource, not of its accuracy or the labor market. We propose a held-out evaluation of both mention-to-concept matching and the usefulness of claim-level provenance for reviewers.
 
 ## 1. Introduction
 
@@ -58,6 +58,21 @@ Figure 2 shows what is in the inventory and how much recorded evidence meets the
 
 The inventory contains 1,988 broad-class skills, 550 knowledge concepts, 67 abilities, 290 languages and 859 credentials. Only 723 of the 1,988 broad-class skill records have the narrower developed-skill kind; the rest include technologies, methods, standards, and other kinds. The validator found no structural errors. It counted 3,555 machine-drafted and 199 proposed records, with zero reviewed or deprecated records. Of 17,229 assertion fields, 1,455 qualified as backed and 15,774 did not. The 1,455 backed assertions comprise 1,217 Wikipedia-derived descriptions and 238 O*NET fields (120 kinds and 118 definitions). No qualifying backing was attributed to a named human check. The Service orientation record illustrates a known failure: its occupational definition concerns helping other people, while its Wikipedia-derived description discusses software architecture [10]. The description still meets the rule because a source match was recorded. The evidence trail exposes the error; the rule does not prevent it. An assertion with no qualifying backing may be correct, incorrect or ambiguous; the audit does not distinguish them. Likewise, a record that passes validation is structurally valid, not necessarily substantively right.
 
+### 4.1 Update after the credential check
+
+The counts above describe the audit pin and remain the baseline. A later contribution checked 88 data and IT credentials against each issuer's own page, using a targeted list rather than a sample of the inventory [12]. The person checking opened and confirmed 85 of the 88 issuer links. On 19 of the 88, the name on the issuer's page differed from the entry's name, for example a credential the issuer has since renamed. That is a finding for this targeted list of credentials, not an error rate for the Lexicon. The check then recorded an issuer page read and a named human check for 80 certification claims [13].
+
+Rerunning the counts on the merged repository at commit `21d5de5` leaves the inventory unchanged: 3,754 concepts, the same class and status counts, and 17,229 assertion fields. Backed assertions rise from 1,455 to 1,535 (8.91%). The 80 new backed claims are certification fields, each with both an issuer page read and a named human check, across 80 entries. No entry has the `reviewed` status, so the conclusion that the inventory is not yet independently reviewed still holds.
+
+| Count | Audit pin (`3cd82a4`) | Merged main (`21d5de5`) |
+|---|---|---|
+| Canonical concepts | 3,754 | 3,754 |
+| Assertion fields | 17,229 | 17,229 |
+| Backed assertions | 1,455 (8.45%) | 1,535 (8.91%) |
+| Claims with a named human check | 0 | 80 |
+| Entries with a named human check | 0 | 80 |
+| Reviewed entries | 0 | 0 |
+
 ## 5. Proposed evaluation
 
 ### 5.1 Matching: when does context help?
@@ -95,3 +110,5 @@ The pinned tree and two commands in §3 reproduce the inventory findings. The wo
 9. Irreducibly Human Work Lexicon. [PostgreSQL entry at the audit pin](https://github.com/nikbearbrown/irreducibly-human-work-lexicon/blob/3cd82a454877e83d3f7eb989136de1d234e9944e/entries/postgresql.json).
 10. Irreducibly Human Work Lexicon. [Service orientation entry at the audit pin](https://github.com/nikbearbrown/irreducibly-human-work-lexicon/blob/3cd82a454877e83d3f7eb989136de1d234e9944e/entries/service-orientation.json).
 11. Mapping Commons. [A Simple Standard for Sharing Ontology Mappings (SSSOM)](https://mapping-commons.github.io/sssom/dev/). Specification.
+12. Irreducibly Human Work Lexicon. [Credential check results](https://github.com/nikbearbrown/irreducibly-human-work-lexicon/blob/21d5de50/notes/deepa-shenoy/credential-check/summary.md), pull request #7.
+13. Irreducibly Human Work Lexicon. [Credential check applied to entries](https://github.com/nikbearbrown/irreducibly-human-work-lexicon/pull/9), pull request #9, and [recount script](https://github.com/nikbearbrown/irreducibly-human-work-lexicon/blob/main/notes/deepa-shenoy/recount_merged_main.py).
