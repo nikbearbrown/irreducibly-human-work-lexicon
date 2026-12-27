@@ -10,6 +10,7 @@ Contributor notes for the Irreducibly Human Work Lexicon. My issues and pull req
 | 2 | Credential check: 88 data and IT credentials against each issuer's own page | Merged | #6, #7 |
 | 3 | Apply the credential check to 80 entries (issuer page read + named human check) | Merged | #8, #9 |
 | 4 | Recount on merged main; update the manuscript's human-check statement and add the credential check as a targeted-sample finding | In review | this branch |
+| 5 | Jobs MCP crosswalk as a worked example: all 149 Lexicon IDs resolve across projects (manuscript §4.2) | In review | this branch |
 
 ## Proposed next (not yet claimed)
 
@@ -17,7 +18,6 @@ Proposals, not commitments. I'll open an issue for each one only after the previ
 
 | # | Proposal | Source | Why |
 |---|---|---|---|
-| 5 | Jobs MCP crosswalk as a worked example: 149 checked links (120 shared O\*NET concepts and 29 source-checked identities) | Jobs MCP dataset, work-lexicon pass | Requested on December 15 and 18; shows identifiers carrying across projects, not matching accuracy |
 | 6 | Held-out matching evaluation (manuscript §5.1): test set, annotation rules and an exact-form baseline; I would not be a rater | Openly reusable job and course text | The manuscript describes the design |
 | 7 | Human review of the claims two or more models contradicted, starting with data and software entries | Vendor documentation | `docs/REVIEW-FLAGS.md` lists 114 such claims |
 | 8 | Review the 110 drafted hot-technology entries (Excel, Git, MySQL, Power BI and others) so they can be merged | O\*NET 31.0 listing, vendor documentation | Branch `data/onet-hot-tech-entries-20261107` |
@@ -29,6 +29,7 @@ Proposals, not commitments. I'll open an issue for each one only after the previ
 |---|---|
 | `verify_paper_claims.py` | Re-checks every number the manuscript (v0.2) reports against a checkout. Read-only; standard library plus `tools/lexicon.py` for the backing rule. |
 | `recount_merged_main.py` | Recounts the same numbers on the current checkout and sets them beside the draft's pinned baseline, including claims and entries with a named human check. |
+| `crosswalk-check/check_crosswalk_ids.py` | Checks that each of the 149 Jobs MCP crosswalk links resolves to the same Lexicon entry and that the Jobs MCP record carries the ID. |
 | `credential-check/` | The credential check: scope, confirmed links, results and the script that rebuilds them. |
 
 Run them from the repository top:
@@ -54,6 +55,14 @@ At the audit pin (`3cd82a4`) the recount reproduces every baseline number. On me
 | Reviewed entries | 0 | 0 |
 
 All other class and status counts are unchanged. The 80 new backed claims are certification fields with both an issuer page read and a named human check. The 19 name differences found in the credential check are a result for that targeted list of 88 credentials, not an error rate for the Lexicon. The manuscript keeps the pinned counts as its baseline and reports these in a short update section (§4.1).
+
+## Crosswalk identifier check (2026-12-27)
+
+The Jobs MCP dataset (commit `4412bfb`) links 149 records to Lexicon IDs: 120 O\*NET-backed skills, knowledge areas and abilities matched on element code, name and family, and 29 identities checked from primary sources. All 149 IDs resolve to the same entry with the same key at the audit pin (`3cd82a4`), at the crosswalk's own Lexicon commit (`5a2b44d`) and at merged main (`21d5de5`), and every linked Jobs MCP record carries the ID. This shows identifiers carrying across projects, not matching accuracy.
+
+```sh
+python3 -I notes/deepa-shenoy/crosswalk-check/check_crosswalk_ids.py /path/to/jobs-mcp-dataset   # at commit 4412bfb
+```
 
 ## Reproduction check (2026-11-28)
 

@@ -73,6 +73,10 @@ Rerunning the counts on the merged repository at commit `21d5de5` leaves the inv
 | Entries with a named human check | 0 | 80 |
 | Reviewed entries | 0 | 0 |
 
+### 4.2 Example: identifiers carried across projects
+
+A separate public project, the Jobs MCP dataset, linked 149 of its records to Lexicon IDs [14]. Of these, 120 are existing O*NET-backed skills, knowledge areas and abilities, matched when the O*NET element code, canonical name and family agreed in both projects. The other 29 are identities its maintainers checked against primary sources: 19 technologies, six applied skills, two knowledge areas and two certifications. We checked every link against the Lexicon. All 149 IDs resolve to the same entry, with the same key, at the audit pin, at the commit the crosswalk was built from, and at merged main. Each linked Jobs MCP record carries the Lexicon ID [15]. The stable ID therefore lets another project refer to a concept without copying its definitions or variants. This shows that identifiers carry across projects. It says nothing about how accurately the Lexicon matches mentions in real text, which is the question the evaluation in §5.1 addresses. The remaining 3,605 entries are unlinked, which means they have not been examined there, not that they were rejected.
+
 ## 5. Proposed evaluation
 
 ### 5.1 Matching: when does context help?
@@ -112,3 +116,5 @@ The pinned tree and two commands in §3 reproduce the inventory findings. The wo
 11. Mapping Commons. [A Simple Standard for Sharing Ontology Mappings (SSSOM)](https://mapping-commons.github.io/sssom/dev/). Specification.
 12. Irreducibly Human Work Lexicon. [Credential check results](https://github.com/nikbearbrown/irreducibly-human-work-lexicon/blob/21d5de50/notes/deepa-shenoy/credential-check/summary.md), pull request #7.
 13. Irreducibly Human Work Lexicon. [Credential check applied to entries](https://github.com/nikbearbrown/irreducibly-human-work-lexicon/pull/9), pull request #9, and [recount script](https://github.com/nikbearbrown/irreducibly-human-work-lexicon/blob/main/notes/deepa-shenoy/recount_merged_main.py).
+14. Jobs MCP dataset. [Irreducibly Human Work Lexicon pass](https://github.com/nikbearbrown/jobs-mcp-dataset/blob/4412bfb4694273214ab051a91f009b411b48b33c/dataset/work-lexicon-pass.md) and [crosswalk](https://github.com/nikbearbrown/jobs-mcp-dataset/blob/4412bfb4694273214ab051a91f009b411b48b33c/dataset/evidence/work-lexicon/crosswalk.jsonl), commit 4412bfb.
+15. Irreducibly Human Work Lexicon. [Crosswalk identifier check](https://github.com/nikbearbrown/irreducibly-human-work-lexicon/blob/main/notes/deepa-shenoy/crosswalk-check/check_crosswalk_ids.py).
